@@ -1,6 +1,6 @@
 # Actividad 19: Arquitectura y desarrollo de microservicios
 
-
+### Bloque 1
 ### 1. Evolución de la Arquitectura
 La industria ha transitado por tres etapas principales para resolver la complejidad del software:
 
@@ -32,3 +32,6 @@ Adoptar microservicios introduce la complejidad de los sistemas distribuidos.
 ### 5. Principios de Diseño
 * **DDD (Domain-Driven Design)**: Es fundamental para trazar los límites de cada microservicio. Se utilizan los "Bounded Contexts" (Contextos Delimitados) para asegurar que cada servicio modelo un dominio específico (ej. "Facturación") sin mezclarse con otros.
 * **DRY (Don't Repeat Yourself) con precaución**: En microservicios, compartir demasiado código (librerías comunes para todo) puede crear un "acoplamiento oculto". A veces es preferible una **duplicación controlada** de código pequeño en lugar de forzar a dos servicios a depender de la misma librería compartida que, si cambia, rompe ambos.
+
+### Bloque 2: 
+ Todas las evidencias de elaboración de la arquitectura se encuentran en la carpeta evidencia

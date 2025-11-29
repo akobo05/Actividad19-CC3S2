@@ -1,0 +1,19 @@
+Salida despues de ejecutar el comando docker run:
+aaron@aarons-computer:~/UNI/DesarrolloSoftware/Curso-CC3S2/labs/Laboratorio10$ docker run --rm -d --name ejemplo-ms -p 8000:80 ejemplo-microservice:0.1.0
+2e2cbaaec5472a4884b4d9ceb2acf86ed689910a9a6a3640f36da5cb07f94e4f
+
+Nota : se uso -p 8000:80 ya de el puerto 80:80 estaba en uso 
+
+Salida despues de ejecutar el comando docker ps:
+aaron@aarons-computer:~/UNI/DesarrolloSoftware/Curso-CC3S2/labs/Laboratorio10$ docker ps
+CONTAINER ID   IMAGE                         COMMAND                  CREATED          STATUS                          PORTS                                                                                                                                                     NAMES
+2e2cbaaec547   ejemplo-microservice:0.1.0    "uvicorn microservic…"   34 seconds ago   Up 33 seconds                   0.0.0.0:8000->80/tcp, [::]:8000->80/tcp                                                                                                                   ejemplo-ms
+173e8603b588   razzeti/servicio-reniec-lp2   "./start.sh"             3 weeks ago      Up 4 hours                                                                                                                                                                                servicio-reniec-lp2
+4187b1ac1f01   razzeti/servicio-banco-lp1    "java -jar app.jar"      3 weeks ago      Up 4 hours                      8080/tcp                                                                                                                                                  servicio-banco-lp1
+daf30a272db3   grafana/grafana:latest        "/run.sh"                3 weeks ago      Restarting (1) 54 seconds ago                                                                                                                                                             grafana
+725a863ee127   postgres:15                   "docker-entrypoint.s…"   3 weeks ago      Up 4 hours                      5432/tcp                                                                                                                                                  postgres-db
+1d5240e771f2   rabbitmq:4.0-management       "docker-entrypoint.s…"   3 weeks ago      Up 4 hours                      4369/tcp, 5671/tcp, 0.0.0.0:5672->5672/tcp, [::]:5672->5672/tcp, 15671/tcp, 15691-15692/tcp, 25672/tcp, 0.0.0.0:15672->15672/tcp, [::]:15672->15672/tcp   rabbitmq
+ee42329755b9   prom/prometheus:latest        "/bin/prometheus --c…"   3 weeks ago      Up 4 hours                      0.0.0.0:9090->9090/tcp, [::]:9090->9090/tcp                                                                                                               prometheus
+05a8e8565633   mysql:8.0                     "docker-entrypoint.s…"   3 weeks ago      Up 4 hours                      3306/tcp, 33060/tcp                                                                                                                                       mysql-db
+
+

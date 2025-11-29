@@ -1,0 +1,11 @@
+Salida despues de ejecutar el comando curl -i http://localhost:8000/api/items/
+aaron@aarons-computer:~/UNI/DesarrolloSoftware/Curso-CC3S2/labs/Laboratorio10$ curl -i http://localhost:8000/api/items/
+HTTP/1.1 200 OK
+date: Sat, 29 Nov 2025 00:22:37 GMT
+server: uvicorn
+content-length: 148
+content-type: application/json
+
+[{"name":"evidence-item","description":"Evidencia: fila para capturas","id":1},{"name":"second-item","description":"Otra fila de evidencia","id":2}]
+
+Nota : En clase agregue "evidencias"

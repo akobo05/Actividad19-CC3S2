@@ -1,0 +1,13 @@
+Salida de los logs 
+aaron@aarons-computer:~/UNI/DesarrolloSoftware/Curso-CC3S2/labs/Laboratorio10$ docker logs -n 200 ejemplo-ms
+2025-11-29 00:17:41,784 - INFO - microservice - Arrancando la aplicación
+2025-11-29 00:17:41,784 - INFO - microservice - Inicializando base de datos en app.db
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:80 (Press CTRL+C to quit)
+INFO:     172.17.0.1:51894 - "GET /api/items/ HTTP/1.1" 200 OK
+2025-11-29 00:27:38,283 - INFO - microservice - Ítem insertado: test-docker (id=3)
+2025-11-29 00:27:38,283 - INFO - microservice - Ítem creado por la lógica de negocio: {'id': 3, 'name': 'test-docker', 'description': 'probando persistencia'}
+INFO:     172.17.0.1:39290 - "POST /api/items/ HTTP/1.1" 201 Created
+INFO:     172.17.0.1:48194 - "GET /api/items/ HTTP/1.1" 200 OK
